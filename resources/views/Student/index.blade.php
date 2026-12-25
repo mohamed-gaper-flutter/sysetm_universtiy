@@ -30,7 +30,6 @@
     </select>
 </div>
 
-<script src="js/role.js"></script>
 
             <a class="logout" href="{{ route('StudentController.index') }}">↪</a>
         </div>
